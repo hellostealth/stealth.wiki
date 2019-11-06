@@ -1,4 +1,4 @@
-# Stealth
+# <a href='https://hellostealth.org'><img src='logo.svg' height='120' alt='Stealth Logo' aria-label='hellostealth.org' /></a>
 
 Stealth includes everything you need to build amazing chatbots with tools you know and love.
 
