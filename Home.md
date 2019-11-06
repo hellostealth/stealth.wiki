@@ -1,4 +1,4 @@
-# <img src='logo.svg' height='120' alt='Stealth Logo' aria-label='hellostealth.org' />
+# [https://github.com/hellostealth/stealth/blob/master/logo.svg|alt=Stealth]]
 
 Stealth includes everything you need to build amazing chatbots with tools you know and love.
 
