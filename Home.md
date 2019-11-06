@@ -1,4 +1,4 @@
-![Stealth](https://github.com/hellostealth/stealth/blob/master/logo.svg)
+![Stealth](https://github.com/hellostealth/stealth/blob/master/logo.svg | width=300)
 ***
 
 Stealth includes everything you need to build amazing chatbots with tools you know and love.
