@@ -63,28 +63,28 @@ stealth generate flow <NAME>
 The `FlowMap` file is where each flow and it's respective states are defined for your bot. Here is an example `flow_map.rb`:
 
 ```ruby
-    class FlowMap
-    
-      include Stealth::Flow
-    
-      flow :hello do
-        state :say_hello
-        state :ask_name
-        state :get_name, fails_to: :ask_name
-        state :say_wow, redirects_to: :say_hello
-        state :say_bye, redirects_to: 'goodbye->say_goodbye'
-      end
-    
-      flow :goodbye do
-        state :say_goodbye
-      end
-    
-      flow :catch_all do
-        state :level1
-        state :level2
-      end
-    
-    end
+class FlowMap
+
+  include Stealth::Flow
+
+  flow :hello do
+    state :say_hello
+    state :ask_name
+    state :get_name, fails_to: :ask_name
+    state :say_wow, redirects_to: :say_hello
+    state :say_bye, redirects_to: 'goodbye->say_goodbye'
+  end
+
+  flow :goodbye do
+    state :say_goodbye
+  end
+
+  flow :catch_all do
+    state :level1
+    state :level2
+  end
+
+end
 ```
 
 Here we have defined three flows: `hello`, `goodbye`, and `catch_all`. These are the default flows that are generated for you when you create a new bot. We have made a few changes above to highlight some functionality.
