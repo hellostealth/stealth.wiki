@@ -4,4 +4,4 @@
 * [Basics](/wiki/Basics)
 * [Sessions](/wiki/Sessions)
 * [Controllers](/wiki/Controllers)
-  *[Interrupt Detection](/wiki/Interrupt-Detection)
+  * [Interrupt Detection](/wiki/Interrupt-Detection)
