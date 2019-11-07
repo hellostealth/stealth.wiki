@@ -11,3 +11,6 @@
 * [Config](https://github.com/hellostealth/stealth/wiki/Config)
 * [Message Platforms](https://github.com/hellostealth/stealth/wiki/Message-Platforms)
 * [NLP](https://github.com/hellostealth/stealth/wiki/NLP)
+* [Analytics](https://github.com/hellostealth/stealth/wiki/Analytics)
+* [CLI](https://github.com/hellostealth/stealth/wiki/CLI)
+* [Deployment](https://github.com/hellostealth/stealth/wiki/Deployment)
