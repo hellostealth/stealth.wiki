@@ -46,6 +46,6 @@ If a user has encountered the maximum number of CatchAll levels as you have defi
 
 ## Caveats
 
-### Messages are ignored
+### Triggering Catch-Alls within the `CatchAllsController`
 
-Starting in Stealth 2.0, messages received by a user in the `catch_all` flow will be ignored. If within your CatchAll you are asking your user a questions and expecting a response, you will need to move that interaction into a different controller. After retrying in `level1`, we recommend that for levels 2 and 3 you present the user with payload buttons instead.
+In order to prevent infinite loops, starting in Stealth 2.0, errors raised within the `catch_all` flow will be ignored.
