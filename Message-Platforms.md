@@ -49,6 +49,16 @@ default: &default
   #   auth_token: XXXTWILIO_AUTH_TOKENXXX
   #   from_phone: +14155330000
 
+  # ===========================================
+  # ===== Example Luis NLP Service Setup ======
+  # ===========================================
+  # nlp_integration: luis
+  # luis:
+  #   endpoint: <%= ENV['LUIS_ENDPOINT'] %>
+  #   app_id: <%= ENV['LUIS_APP_ID'] %>
+  #   subscription_key: <%= ENV['LUIS_SUBSCRIPTION_KEY'] %>
+  #   tz_offset: 0
+
 production:
   <<: *default
 development:
