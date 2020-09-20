@@ -18,14 +18,24 @@ Stealth keeps track of how many times a CatchAll is triggered for a given sessio
 By default, a Stealth bot comes with the first level CatchAll already defined. Here is the `CatchAllsController` action and associated reply:
 
 ```ruby
-def level1
-  send_replies
+class CatchAllsController < BotController
 
-  if previous_session_specifies_fails_to?
-    step_to flow: previous_session.flow_string, state: previous_state.to_s
-  else
-    step_to session: previous_session - 2.states
+  def level1
+    send_replies
+
+    if fail_session.present?
+      step_to session: fail_session
+    else
+      step_to session: previous_session - 2.states
+    end
   end
+
+private
+
+   def fail_session
+     previous_session.flow.current_state.fails_to
+   end
+
 end
 ```
 
