@@ -2,7 +2,7 @@ Stealth can be extended with NLP/NLU integrations. While these are not needed fo
 
 # Todo
 
-Luis setup
+Luis NLP setup
 
 ## `services.yml`
 
