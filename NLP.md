@@ -7,7 +7,6 @@ Luis NLP setup
 ## `services.yml`
 
 ```yaml
-default: &default
   
   # ===========================================
   # ===== Example Luis NLP Service Setup ======
@@ -19,10 +18,4 @@ default: &default
   #   subscription_key: <%= ENV['LUIS_SUBSCRIPTION_KEY'] %>
   #   tz_offset: 0
 
-production:
-  <<: *default
-development:
-  <<: *default
-test:
-  <<: *default
 ```
