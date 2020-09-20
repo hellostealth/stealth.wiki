@@ -29,7 +29,7 @@ You will want a production `Procfile` separate from your development `Procfile.d
 
 ```Procfile
 web: bundle exec puma -C config/puma.rb
-sidekiq: bundle exec sidekiq -C config/sidekiq.yml -q webhooks -q default -r ./config/boot.rb
+sidekiq: bundle exec sidekiq -C config/sidekiq.yml -q stealth_webhooks -q stealth_replies -r ./config/boot.rb
 release: bundle exec rake db:migrate
 ```
 
